@@ -606,8 +606,9 @@ Implemented across the four phases described, the UIWP transforms the IASD from 
 
 ## Appendix B — Recommended Reading
 
-- ITIL Version 5 Foundation Guide (Axelos, 2026)
-- ITIL v5 Practice Manager: Monitor, Support and Fulfil (MSF) Module (Axelos, 2026)
+- PeopleCert, ITIL Foundation (Version 5) Syllabus v5.0 (2026)
+- PeopleCert, ITIL 5 Practice Manager certification pages: Monitor, Support and Fulfil (MSF), Plan, Implement and Control (PIC), Collaborate, Assure and Improve (CAI)
+- Canonical source summary: [docs/REFERENCES.md](docs/REFERENCES.md)
 - Microsoft Graph API documentation: `learn.microsoft.com/graph`
 - Atlassian REST API documentation: `developer.atlassian.com/cloud/jira/service-desk/`
 - OWASP Web Application Security Testing Guide (for UIWP security review)
@@ -615,7 +616,7 @@ Implemented across the four phases described, the UIWP transforms the IASD from 
 
 ---
 
-*This paper is the sixth and final entry in the ITIL v5 Practical Solutions series. It should be read in conjunction with the preceding five papers, which provide the conceptual foundation and detailed specifications for all tools, integrations, and policies referenced here.*
+*This paper is the sixth entry in the ITIL v5 Practical Solutions series. It should be read in conjunction with the preceding papers, which provide the conceptual foundation and detailed specifications for all tools, integrations, and policies referenced here, and with the Phase 4 AI and Analytics paper that builds on the platform described here.*
 
 ---
 

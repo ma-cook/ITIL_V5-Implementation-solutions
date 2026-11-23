@@ -1021,9 +1021,10 @@ CREATE TABLE bot_interaction_log (
 
 ## Appendix B — Recommended Reading
 
-- ITIL Version 5 Foundation Guide (Axelos, 2026)
-- ITIL v5 Practice Manager: Monitor, Support and Fulfil (MSF) Module (Axelos, 2026)
-- ITIL v5 AI Governance Supplement: 6C AI Capability Model in Practice (Axelos, 2026)
+- PeopleCert, ITIL Foundation (Version 5) Syllabus v5.0 (2026)
+- PeopleCert, ITIL 5 Practice Manager certification pages: Monitor, Support and Fulfil (MSF), Plan, Implement and Control (PIC), Collaborate, Assure and Improve (CAI)
+- PeopleCert, ITIL 5 certification scheme and AI Governance extension information
+- Canonical source summary: [docs/REFERENCES.md](docs/REFERENCES.md)
 - Sentence Transformers documentation: `sbert.net`
 - LightGBM documentation: `lightgbm.readthedocs.io`
 - Azure Bot Framework documentation: `learn.microsoft.com/azure/bot-service`

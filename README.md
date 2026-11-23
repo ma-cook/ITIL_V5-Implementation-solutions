@@ -114,7 +114,7 @@ Addresses the organisational and governance dimension of an ITIL v5 IASD transit
 - Standard Change Register for IASD automated actions (template)
 - **Phased implementation roadmap with policy and governance gates (Phases 0–4)**
 - Managing organisational resistance; communication plan
-- ITIL v5 certification pathways (MSF, PIC, SVX) and timing within implementation phases
+- ITIL v5 certification pathways (MSF, PIC, CAI) and timing within implementation phases
 - Appendices: Policy Gap Analysis Worksheet; Standard Change Register Template; IASD CAB Sub-Committee Terms of Reference
 
 ---
@@ -142,10 +142,44 @@ The capstone paper of this series. Synthesises all preceding papers and proposes
 
 ---
 
+### 7. [UIWP Phase 4: AI Training on Service Desk Data and Advanced Analytics](ITILV5-Phase4-AI-Analytics.md)
+
+**Type:** Advanced Implementation Chapter  
+**Audience:** ITSM managers, data engineers, AI governance leads, senior service desk stakeholders
+
+Builds on the UIWP specification with ML-based ticket classification, predictive device health alerting, a PSLM feedback loop dashboard, chat assistant integration and management reporting. All capabilities are governed through the repo's 6C capability and governance checklist and the Change Enablement process.
+
+**Key topics covered:**
+- Training data preparation and controlled resolution categories
+- Ticket classification with confidence thresholds and human override
+- Trend-based predictive health alerts
+- Support-to-Discover feedback dashboard
+- Microsoft Teams and Slack assistant patterns
+- Power BI and Confluence export integration
+- Model validation, rollback, audit and change gates
+
+---
+
+## Foundation Study Hub and Deep-Dive Guides
+
+The [ITIL® (Version 5) Foundation Training Programme](ITIL_Version5_Training_Document.md) is the recommended starting point. It links to eight focused guides:
+
+- [Canonical sources and correction table](docs/REFERENCES.md)
+- [Key terms and service relationships](docs/01-key-terms-and-service-relationships.md)
+- [Four dimensions and PESTLE](docs/02-four-dimensions-and-pestle.md)
+- [Product and service lifecycle](docs/03-product-service-lifecycle.md)
+- [ITIL value system](docs/04-itil-value-system.md)
+- [Value streams](docs/05-value-streams.md)
+- [ITIL and AI](docs/06-ai-and-ai-governance.md)
+- [ITIL and other frameworks](docs/07-itil-and-other-frameworks.md)
+- [Exam preparation and mock exam](docs/08-exam-preparation-and-mock-exam.md)
+
+---
+
 ## Quick Reference: How the Series Fits Together
 
 ```
-Foundation Training (Paper 1)
+Foundation Training (Paper 1) + docs/ deep-dive guides
 │   ITIL v5 concepts · 8-stage lifecycle · 6C AI Capability Model · practices · exam guide
 │
 Research Paper (Paper 2)
@@ -160,8 +194,11 @@ Research Paper (Paper 2)
 ├── Change Management & Policy (Paper 5)
 │   Gap analysis · policy templates · change workflows · phased roadmap · CAB governance
 │
-└── Unified Platform Architecture (Paper 6)  ← Final Synthesis
-    Integration assessment · system architecture · UI views · implementation phasing
+├── Unified Platform Architecture (Paper 6)
+│   Integration assessment · system architecture · UI views · implementation phasing
+│
+└── Phase 4 AI & Analytics (Paper 7)  ← Advanced Implementation
+    Model governance · classification · prediction · feedback loop · assistant · reporting
 ```
 
 ---
@@ -186,17 +223,17 @@ Research Paper (Paper 2)
 
 | ITIL v5 Practice | Papers Where Covered |
 | --- | --- |
-| Service Desk | 1, 2, 3, 4, 5, 6 |
-| Incident Management | 1, 2, 3, 4, 5, 6 |
-| Problem Management | 1, 2, 3, 4, 5, 6 |
-| Monitoring & Event Management | 1, 2, 3, 4, 6 |
-| Service Request Management | 1, 2, 3, 6 |
-| Change Enablement (PIC module) | 1, 2, 5, 6 |
-| Service Level Management / XLA | 1, 2, 5, 6 |
-| AI Governance (6C AI Capability Model) | 1, 2, 5, 6 |
+| Service Desk | 1, 2, 3, 4, 5, 6, 7 |
+| Incident Management | 1, 2, 3, 4, 5, 6, 7 |
+| Problem Management | 1, 2, 3, 4, 5, 6, 7 |
+| Monitoring & Event Management | 1, 2, 3, 4, 6, 7 |
+| Service Request Management | 1, 2, 3, 6, 7 |
+| Change Enablement (PIC module) | 1, 2, 5, 6, 7 |
+| Service Level Management / XLA | 1, 2, 5, 6, 7 |
+| AI Capability and Governance (6C) | 1, 2, 5, 6, 7 |
 | IT Asset Management / CMDB | 3, 4, 5, 6 |
-| Supplier Management | 3 |
-| 8-Stage Product and Service Lifecycle (PSLM) | 1, 2, 6 |
+| Supplier Management | 3, 5 |
+| 8-Stage Product and Service Lifecycle (PSLM) | 1, 2, 6, 7 |
 
 ---
 

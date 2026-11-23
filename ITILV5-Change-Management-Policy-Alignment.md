@@ -17,7 +17,7 @@
 
 The preceding chapters of this series focused on *what* to build: monitoring tools, automated remediations, and ITSM integrations. This chapter addresses the organisational change challenge that must accompany technical implementation: **how to compare your current policies and procedures against ITIL v5, identify gaps, and drive controlled updates through a change management workflow that itself demonstrates ITIL v5 principles**.
 
-An ITSM transformation that deploys sophisticated automation without updating the policies that govern it creates a compliance gap. Equally, a policy update programme that does not account for ITIL v5's new constructs - the Product and Service Lifecycle Model, Experience Level Agreements, and the 6C AI governance framework - will miss the structural improvements the framework offers.
+An ITSM transformation that deploys sophisticated automation without updating the policies that govern it creates a compliance gap. Equally, a policy update programme that does not account for ITIL v5's new constructs - the Product and Service Lifecycle Model, Experience Level Agreements, and the ITIL AI Capability Model (6C) with its governance controls - will miss the structural improvements the framework offers.
 
 > 💡 This chapter is designed to be practical and actionable. It provides a gap analysis framework, a policy inventory template, change management workflow patterns for both JSM and generic ITSM platforms, and a phased implementation roadmap that ties the technical chapters together into a governed transition plan.
 
@@ -33,40 +33,43 @@ Organisations that have implemented ITIL 4 will find that ITIL v5 is an evolutio
 | --- | --- | --- |
 | Service Value Chain (SVC) | Product and Service Lifecycle Model (PSLM) | Service design and improvement procedures need updating to reference PSLM stages |
 | Service Value System (SVS) | SVS retained but extended | Existing SVS-based policy documents remain valid; supplement with PSLM references |
-| General Management Practices (34) | Practice Manager modules (PIC, MSF, SVX) | Training, role definitions, and certification requirements should reference module structure |
-| Continual Improvement practice | Embedded in each PSLM stage | CI records and procedures should reference PSLM stage outputs |
+| ITIL 4 practice groups | v5 general and product & service management practice groups; Practice Manager modules (PIC, MSF, CAI) | Training, role definitions, and certification requirements should reference module structure |
+| Continual Improvement practice | Embedded across the eight-stage lifecycle, with a formal Support stage | CI records and procedures should reference lifecycle stage outputs |
 | Change Control practice | Change Enablement practice (in PIC module) | Change policy naming and scope may need updating |
-| No native AI governance | 6C AI Governance Model | New: AI governance policy required where any AI-assisted or automated actions are used |
-| SLAs as primary metric | XLAs formally mandated alongside SLAs | SLA documents need XLA companion metrics added |
-| Sustainability: optional | Sustainability: mandatory principle | Procurement, asset management, and disposal policies need sustainability clauses |
+| No native AI governance | ITIL AI Capability Model (6C) plus separate AI governance controls | New: AI governance policy required where any AI-assisted or automated actions are used |
+| SLAs as primary metric | Experience metrics/XLAs emphasised alongside SLAs | SLA documents need XLA companion metrics added |
+| Sustainability as a newer concept | Explicit service-quality and value consideration | Procurement, asset management, and disposal policies need sustainability clauses |
 
 ### 1.2 The PSLM and What It Means for Your Procedures
 
-The shift from Service Value Chain to **Product and Service Lifecycle Model (PSLM)** is the most structurally significant change. The PSLM treats every service as moving through five stages:
+The introduction of the **Product and Service Lifecycle Model (PSLM)** alongside the retained Service Value Chain is the most structurally significant change. The PSLM describes eight iterative activities:
 
 ```
-Discover → Design → Transition → Support → Improve
+Discover → Design → Acquire → Build → Transition → Operate → Deliver → Support
 ```
 
-Unlike the SVC's parallel activities, the PSLM implies a **deliberate lifecycle gate** between each stage. This has direct procedural implications:
+These activities are not a strict waterfall, and the SVC and SVS remain valid models. The lifecycle does, however, create clear governance checkpoints that affect procedures:
 
-- **Discover stage procedures** should capture how telemetry data from *Support* (incident trends, hardware failure rates, XLA scores) feeds into decisions about new services or service changes
-- **Design stage procedures** should include a step for reviewing endpoint health score data and known recurring issues before finalising a service design
-- **Transition stage** should reference ITIL v5's *change enablement* process and require an automated remediation impact assessment for changes to device configurations
-- **Support stage procedures** - the largest set - should reference the IASD model's four operational modes (Silent Monitoring, Proactive Engagement, Automated Remediation, Human-Led Response)
-- **Improve stage procedures** should mandate XLA review alongside SLA review at defined intervals
+- **Discover** should capture how telemetry from *Support* (incident trends, hardware failure rates, XLA scores) feeds decisions about new services or service changes
+- **Design** should review endpoint health data and known recurring issues before finalising a service design
+- **Acquire** should cover supplier selection, contracts and sustainability criteria for products and services
+- **Build** should define development, configuration and test gates before release, including automation and AI components
+- **Transition** should reference Change Enablement and require an automated-remediation impact assessment for device configuration changes
+- **Operate** should cover routine monitoring, event handling and operational control of live services
+- **Deliver** should include service journeys, user experience, SLA/XLA reporting and value realisation
+- **Support** should reference the IASD model's four operational modes (Silent Monitoring, Proactive Engagement, Automated Remediation, Human-Led Response), and feedback from this stage should drive continual improvement across all activities
 
 ### 1.3 New Policies Required by ITIL v5
 
-The following policy documents are **required by ITIL v5** that most ITIL 4 organisations will not have:
+The following policy documents are **needed to operationalise ITIL v5** and are likely to be absent from many ITIL 4 organisations:
 
 | Policy Document Required | Triggering ITIL v5 Element | Urgency |
 | --- | --- | :---: |
-| AI and Automation Governance Policy | 6C AI Governance Model | 🔴 High |
+| AI and Automation Governance Policy | ITIL AI Capability Model (6C) and AI governance controls | 🔴 High |
 | Experience Level Agreement (XLA) Policy | XLA formal adoption | 🔴 High |
-| Automated Remediation Standard Change Register | Change Enablement / 6C Control | 🔴 High |
-| Endpoint Telemetry Data Handling Policy | GDPR / 6C Compliance | 🟠 Medium |
-| Sustainability Principles in IT Procurement | ITIL v5 Sustainability pillar | 🟡 Low–Medium |
+| Automated Remediation Standard Change Register | Change Enablement / 6C Coordination | 🔴 High |
+| Endpoint Telemetry Data Handling Policy | GDPR / 6C Curation and Communication | 🟠 Medium |
+| Sustainability Principles in IT Procurement | ITIL v5 service-quality and value considerations | 🟡 Low–Medium |
 | PSLM Service Entry and Exit Criteria | PSLM governance | 🟠 Medium |
 
 ---
@@ -220,18 +223,18 @@ This policy governs the development, deployment, and ongoing operation of all au
 
 This policy applies to all automated scripts, remediation workflows, AI-assisted triage tools, and ITSM automation rules that initiate actions on user devices, cloud service configurations, or ITSM records without direct human initiation at the point of action.
 
-**3. The 6C Framework**
+**3. The 6C Capability and Governance Checklist**
 
-All automation and AI deployments must demonstrate compliance with each of the following six dimensions prior to production deployment:
+All automation and AI deployments must be assessed against the ITIL AI Capability Model (6C) and the governance controls derived from it prior to production deployment:
 
-| Dimension | Requirement |
+| 6C capability | Governance requirement |
 | --- | --- |
-| **Control** | An accountable owner (a named role) is designated for each automated action. A human override mechanism exists and is documented. |
-| **Compliance** | Automated actions are registered as Standard Changes in the Change Register. All actions are logged with full audit trail. |
-| **Culture** | Technicians are informed of all automation in their operational scope. Automation is introduced in consultation with affected teams. |
-| **Competence** | Automated scripts are tested in a non-production environment before deployment. Detection and remediation logic is validated against current hardware and software catalogue. |
-| **Communication** | Users receive a notification when an automated action is taken on their device. Notification templates are approved by the service desk manager. |
-| **Continual Improvement** | Automated action outcomes are reviewed monthly against XLA metrics. Actions with negative XLA outcomes are suspended pending review. |
+| **Creation** | AI-generated content, summaries or configuration suggestions have a named human reviewer before publication or deployment. |
+| **Curation** | Input data and knowledge sources are classified, quality-checked, version-controlled and validated against the current hardware and software catalogue. |
+| **Clarification** | AI interpretation of ambiguous requests is explainable to users and technicians, and can be corrected or overridden. |
+| **Cognition** | Predictions and recommendations use documented confidence thresholds, are validated before use and are monitored for drift and override rates. |
+| **Communication** | Users are told when AI or automation is involved and when an automated action has been taken on their device; notification templates are approved by the service desk manager. |
+| **Coordination** | Automated workflows have named owners, human override mechanisms, bounded scope, audit trails and appropriate change classification. |
 
 **4. Standard Change Classification for Automated Actions**
 
@@ -246,7 +249,7 @@ Automated remediation scripts may be classified as Standard Changes when all of 
 **5. Metrics and Review**
 
 - Monthly: automated action volume, success rate, user complaint rate, XLA survey scores for automated closures
-- Quarterly: 6C compliance review for all active automation; retire or remediate non-compliant automations
+- Quarterly: 6C capability and governance review for all active automation; retire or remediate non-compliant automations
 - Annually: full policy review against updated ITIL v5 guidance and organisational risk appetite
 
 ---
@@ -338,22 +341,22 @@ Configure a JSM Change Request screen with the following fields relevant to IASD
 | --- | --- | --- |
 | Change Category | Dropdown | Standard / Normal / Emergency |
 | Automation Impact | Dropdown | No automated action / Updates existing auto / Adds new auto |
-| 6C Compliance Checklist | Checkbox group | Control, Compliance, Culture, Competence, Communication, Continual Improvement |
+| 6C Capability & Governance Checklist | Checkbox group | Creation, Curation, Clarification, Cognition, Communication, Coordination |
 | Affected CIs | CI picker (CMDB) | Configuration Management |
 | Rollback Plan | Text area | Change Enablement |
 | Test Results | File attachment | Change Enablement |
 | XLA Impact Assessment | Text area | Service Level Management |
 | Risk Score | Calculated (Low/Medium/High) | Risk Management |
 
-**JSM automation rule for 6C compliance gate:**
+**JSM automation rule for 6C capability and governance gate:**
 
 ```
 Trigger: Issue Transitioned (to 'CAB Review')
 Condition: Issue Type = Change Request AND Automation Impact != 'No automated action'
 Action: 
-  Check: all six 6C Compliance Checklist items are checked
+  Check: all six 6C Capability & Governance Checklist items are checked
   If not all checked:
-    Add comment: "This change includes automated actions. All 6C compliance 
+    Add comment: "This change includes automated actions. All 6C capability and governance 
                   checkboxes must be completed before CAB review."
     Transition back to: Technical Review
 ```
@@ -391,7 +394,7 @@ Emergency changes in the IASD context are most likely triggered by:
 ### Post-Emergency Actions (within 72 hours)
 - [ ] Post-Incident Review scheduled
 - [ ] Normal Change raised to formalise the emergency fix
-- [ ] 6C compliance review for the affected automation
+- [ ] 6C capability and governance review for the affected automation
 - [ ] Update Standard Change Register if the trigger condition was incorrect
 - [ ] Lessons learned shared with CAB sub-committee
 ```
@@ -563,7 +566,7 @@ Phase 4: Optimisation and AI Integration (Months 13–24)
 - [ ] **Update**: AI/Automation Governance Policy - expand to cover AI-assisted triage; add accuracy validation requirement; add demographic/device-class bias review
 - [ ] **Create**: PSLM Feedback Procedure - documents how Support stage data (incident trends, health scores, XLA outcomes) is formally submitted to IT leadership for service and procurement decisions (Discover stage gate)
 - [ ] **Update**: Problem Management Procedure - add predictive problem pattern detection section (ML-identified patterns)
-- [ ] **Create**: IT Service Desk AI Model Governance Register - tracks all ML models in use, training data sources, validation results, and review schedule (ITIL v5 6C Competence dimension)
+- [ ] **Create**: IT Service Desk AI Model Governance Register - tracks all ML models in use, training data sources, validation results, and review schedule (ITIL v5 6C Curation and Cognition controls)
 - [ ] **Update**: Asset and CMDB Policy - add lifecycle stage tagging aligned to PSLM; add health score threshold for end-of-life flag
 - [ ] **Create**: Sustainability Principles in IT Procurement - hardware procurement checklist referencing ITIL v5 sustainability pillar; includes energy efficiency, repairability, and disposal considerations
 
@@ -619,14 +622,14 @@ ITIL v5 introduced three **Practice Manager modules** as formal certification pa
 | --- | --- | --- |
 | **MSF (Monitor, Support & Fulfil)** | Service Desk, Incident Mgmt, Problem Mgmt, Monitoring & Event Mgmt, Service Request Mgmt | Service desk analysts, team leads, ITSM managers |
 | **PIC (Plan, Implement & Control)** | Change Enablement, Release Mgmt, Deployment Mgmt, IT Asset Mgmt, Service Configuration Mgmt | Change managers, release engineers, CMDB owners |
-| **SVX (Service Value & Experience)** | Service Level Mgmt, Relationship Mgmt, Supplier Mgmt, Continual Improvement | Service managers, CIOs, vendor managers |
+| **CAI (Collaborate, Assure and Improve)** | Service Level Mgmt, Relationship Mgmt, Supplier Mgmt, Continual Improvement | Service managers, CIOs, vendor managers |
 
 For an IASD implementation team, the recommended certification path is:
 
 1. **All service desk team members**: ITIL Foundation v5 - establishes common language and framework understanding
 2. **Service desk team leads and ITSM managers**: ITIL Practice Manager MSF - deep dive into the five MSF practices directly governing IASD operations
 3. **Change managers and engineers responsible for automation deployment**: ITIL Practice Manager PIC - covers Change Enablement and Configuration Management relevant to the standard change register
-4. **IT management and service owners**: ITIL Practice Manager SVX - covers XLA and service level management at the governance level
+4. **IT management and service owners**: ITIL Practice Manager CAI - covers XLA and service level management at the governance level
 
 ### 7.2 Certification Timing Within Implementation Phases
 
@@ -636,7 +639,7 @@ For an IASD implementation team, the recommended certification path is:
 | Phase 1–2 | Service desk leads: begin ITIL Practice Manager MSF preparation |
 | Phase 2–3 | Change managers: begin ITIL Practice Manager PIC preparation |
 | Phase 3 completion | Service desk leads: sit ITIL Practice Manager MSF examination |
-| Phase 4 | IT management: ITIL Practice Manager SVX; senior analysts: MSF if not already completed |
+| Phase 4 | IT management: ITIL Practice Manager CAI; senior analysts: MSF if not already completed |
 
 ### 7.3 Mapping This Paper Series to ITIL v5 Exam Topics
 

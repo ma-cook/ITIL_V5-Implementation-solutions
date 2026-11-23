@@ -53,7 +53,7 @@ This paper focuses on the physical-layer and near-physical-layer issues that con
 
 ### 2.1 From Service Value Chain to Product and Service Lifecycle Model
 
-ITIL 4 introduced the Service Value System (SVS) with its six-activity Service Value Chain (SVC). ITIL v5 replaces the SVC with the **Product and Service Lifecycle Model (PSLM)**, which treats every service as a living, learning system rather than a linear chain of activities. The PSLM has eight stages:
+ITIL 4 introduced the Service Value System (SVS) with its six-activity Service Value Chain (SVC). ITIL v5 retains the SVS and SVC and adds the **Product and Service Lifecycle Model (PSLM)**, which treats every service as a living, learning system rather than only a chain of activities. The PSLM has eight iterative activities:
 
 > **Discover → Design → Acquire → Build → Transition → Operate → Deliver → Support**
 
@@ -213,7 +213,7 @@ The MSF practice cluster mandates that Monitoring and Event Management feeds dir
 
 ### 5.1 The Automation Maturity Ladder
 
-Not all service desks are ready for the same level of automation. ITIL v5's 6C AI Capability Model implicitly requires organisations to establish capability maturity before expanding automation scope. The following four-stage ladder provides a structured progression:
+Not all service desks are ready for the same level of automation. The 6C AI Capability Model is a functional taxonomy, not a maturity scale, so this repo uses a separate four-stage automation ladder to provide a structured progression for safe deployment:
 
 | Stage | Capability | Example Actions | Governance Gate |
 | :---: | --- | --- | --- |
